@@ -1,4 +1,4 @@
-# Samadbek SHuhratov's  Riga Travel Guide Website  
+# Samadbek Shuhratov's  Riga Travel Guide Website  
 
 This is a simple, informative web page designed to provide a mini travel guide for visitors spending 48 hours in Riga, Latvia. It features an itinerary, photo gallery, top highlights, and useful travel tips.
 
